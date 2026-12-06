@@ -21,7 +21,7 @@
         <a href="#features">功能</a>
         <a href="#privacy">隐私</a>
         <a href="#faq">常见问题</a>
-        <a class="btn btn-sm" data-download href="https://github.com/David-Zhang-YB/purr-pause/releases/latest" rel="noopener">下载</a>
+        <a class="btn btn-sm" href="#install">下载状态</a>
       </div>
     </div>
   </nav>
@@ -33,10 +33,8 @@
       <h1>让一只猫，<br />提醒你的眼睛休息。</h1>
       <p class="tagline">Purr Pause 是一款免费、开源、零打扰的 Windows 护眼小工具。<br class="br-desktop" />每工作 20 分钟，一只猫温柔地走过屏幕，提醒你抬头远眺。</p>
       <div class="cta">
-        <a class="btn btn-primary btn-lg" data-download href="https://github.com/David-Zhang-YB/purr-pause/releases/latest" rel="noopener">⬇ 下载 Windows 版</a>
-        <p class="cta-meta">
-          <span data-version>最新版本 v0.1.2</span> · Windows 10 / 11 · 免费 · 开源
-        </p>
+        <a class="btn btn-primary btn-lg" href="https://github.com/DavidYuboZhang/purr-pause" rel="noopener">查看源码</a>
+        <p class="cta-meta">Windows 可执行版下载已暂停</p>
       </div>
     </div>
 
@@ -144,26 +142,16 @@
     <!-- ============ 下载 CTA 条 ============ -->
     <section class="cta-band">
       <div class="container center reveal">
-        <h2>给你的眼睛，配一只猫。</h2>
-        <p>免费、开源、不到一分钟就能用上。</p>
-        <a class="btn btn-light btn-lg" data-download href="https://github.com/David-Zhang-YB/purr-pause/releases/latest" rel="noopener">⬇ 下载 Windows 版</a>
-        <p class="cta-meta light"><span data-version>最新版本 v0.1.2</span> · Windows 10 / 11</p>
+        <h2>查看 Purr Pause 的发行记录</h2>
+        <a class="btn btn-light btn-lg" href="https://github.com/DavidYuboZhang/purr-pause/releases/tag/v0.1.2" rel="noopener">v0.1.2 发行记录</a>
       </div>
     </section>
 
-    <!-- ============ 安装说明 ============ -->
+    <!-- ============ 下载状态 ============ -->
     <section class="band band-soft" id="install">
       <div class="container narrow">
-        <h2 class="reveal">下载与安装（Windows 10 / 11）</h2>
-        <ol class="steps reveal">
-          <li>点击 <strong>「下载 Windows 版」</strong>，保存 <code>PurrPause-windows.exe</code>。</li>
-          <li>双击运行。</li>
-          <li>首次启动时，Windows 会显示 <strong>"已保护你的电脑"</strong> 蓝色警告。这是因为本应用未购买代码签名证书——所有未签名的小型独立软件都会出现此提示。</li>
-          <li>点击 <strong>"更多信息" → "仍要运行"</strong> 即可（见下方截图的红圈标注）。</li>
-          <li>启动后应用会驻留在右下角托盘，看到 🐱 图标即表示运行成功。</li>
-        </ol>
-        <div class="frame reveal"><img src="assets/screenshots/smartscreen-bypass.png" alt="SmartScreen 警告与绕过指引" loading="lazy" /></div>
-        <p class="note reveal">下载链接由国内服务器加速分发，速度通常比从 GitHub 直接下载快很多。</p>
+        <h2>Windows 下载状态</h2>
+        <p class="note">Purr Pause v0.1.2 的 Windows 可执行版下载已暂停。新版完成许可与签名核验后将在此发布。<a href="https://github.com/DavidYuboZhang/purr-pause#开发" rel="noopener">查看从源码运行的说明</a>。</p>
       </div>
     </section>
 
@@ -172,10 +160,6 @@
       <div class="container narrow">
         <h2 class="reveal">常见问题</h2>
         <div class="reveal">
-          <details>
-            <summary>为什么打开时有安全警告？</summary>
-            <p>因为本应用没有购买代码签名证书（每年 $99–300，现阶段不值得）。所有未签名的独立小软件都会触发 Windows SmartScreen 提示，点 "更多信息 → 仍要运行" 即可。源码完全开放，可自行审计。</p>
-          </details>
           <details>
             <summary>怎么卸载？</summary>
             <p>直接删除下载的 <code>.exe</code> 即可，没有安装程序、不写注册表。如需彻底清理配置，再删除 <code>%APPDATA%\PurrPause\</code> 文件夹。</p>
