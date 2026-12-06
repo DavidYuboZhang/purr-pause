@@ -4,11 +4,11 @@
 
 **A gentle desktop companion that nudges you to follow the 20-20-20 rule.**
 
-[![Release](https://img.shields.io/github/v/release/DavidYuboZhang/purr-pause?include_prereleases&style=flat-square)](https://github.com/DavidYuboZhang/purr-pause/releases/latest)
+[![Release history](https://img.shields.io/github/v/release/DavidYuboZhang/purr-pause?include_prereleases&style=flat-square)](https://github.com/DavidYuboZhang/purr-pause/releases/tag/v0.1.2)
 [![License](https://img.shields.io/github/license/DavidYuboZhang/purr-pause?style=flat-square)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=flat-square&logo=windows&logoColor=white)](https://github.com/DavidYuboZhang/purr-pause/releases/latest)
+![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=flat-square&logo=windows&logoColor=white)
 
-**[⬇ Download for Windows](https://github.com/DavidYuboZhang/purr-pause/releases/latest)** · [中文 README](README.md)
+**[Windows download paused](#windows-download-status)** · [中文 README](README.md)
 
 </div>
 
@@ -32,17 +32,13 @@ Design principles:
 |---|---|
 | ![Tray menu](docs/screenshots/tray-menu.png) | ![Settings window](docs/screenshots/settings-window.png) |
 
-| Rest notification | First-run SmartScreen |
-|---|---|
-| ![Rest notification](docs/screenshots/rest-notification.png) | ![SmartScreen bypass](docs/screenshots/smartscreen-bypass.png) |
+![Rest notification](docs/screenshots/rest-notification.png)
 
-## Install (Windows 10 / 11)
+## Windows download status
 
-1. Download `PurrPause-<version>-windows.exe` from the [Releases page](https://github.com/DavidYuboZhang/purr-pause/releases/latest).
-2. Double-click to run.
-3. On first launch, Windows shows a blue **"Windows protected your PC"** SmartScreen warning. This appears for any small unsigned app — Purr Pause isn't code-signed (a signing certificate costs $99–300/year, which is unjustifiable at this stage).
-4. Click **"More info" → "Run anyway"** (see the annotated SmartScreen screenshot above for the exact buttons to click).
-5. The app lives in your system tray as a 🐱 icon. That means it's running.
+The Windows executable for Purr Pause v0.1.2 is temporarily unavailable. The next build will be published here after license and signing checks are complete.
+
+You can still view the [v0.1.2 release notes](https://github.com/DavidYuboZhang/purr-pause/releases/tag/v0.1.2) or follow the [development instructions](#development) to run from source.
 
 ## macOS support
 
