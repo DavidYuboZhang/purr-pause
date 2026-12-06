@@ -4,11 +4,11 @@
 
 **软提醒，让一只猫陪你做 20-20-20。**
 
-[![Release](https://img.shields.io/github/v/release/DavidYuboZhang/purr-pause?include_prereleases&style=flat-square)](https://github.com/DavidYuboZhang/purr-pause/releases/latest)
+[![Release history](https://img.shields.io/github/v/release/DavidYuboZhang/purr-pause?include_prereleases&style=flat-square)](https://github.com/DavidYuboZhang/purr-pause/releases/tag/v0.1.2)
 [![License](https://img.shields.io/github/license/DavidYuboZhang/purr-pause?style=flat-square)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=flat-square&logo=windows&logoColor=white)](https://github.com/DavidYuboZhang/purr-pause/releases/latest)
+![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=flat-square&logo=windows&logoColor=white)
 
-**[⬇ 下载 Windows 版](https://github.com/DavidYuboZhang/purr-pause/releases/latest)** · [English README](README.en.md)
+**[Windows 下载暂挂](#windows-下载状态)** · [English README](README.en.md)
 
 </div>
 
@@ -34,17 +34,13 @@
 |---|---|
 | ![托盘菜单](docs/screenshots/tray-menu.png) | ![设置窗口](docs/screenshots/settings-window.png) |
 
-| 休息提醒 | 首次启动的 SmartScreen |
-|---|---|
-| ![休息提醒](docs/screenshots/rest-notification.png) | ![SmartScreen 绕过](docs/screenshots/smartscreen-bypass.png) |
+![休息提醒](docs/screenshots/rest-notification.png)
 
-## 下载与安装（Windows 10 / 11）
+## Windows 下载状态
 
-1. 从 [Releases 页面](https://github.com/DavidYuboZhang/purr-pause/releases/latest) 下载 `PurrPause-<版本号>-windows.exe`
-2. 双击运行
-3. 首次启动时，Windows 会显示 **"已保护你的电脑"** 蓝色警告。这是因为本应用未购买代码签名证书——所有未签名的小型独立软件都会出现此提示。
-4. 点击 **"更多信息" → "仍要运行"** 即可（详见上方 SmartScreen 截图的红圈标注）
-5. 启动后应用会驻留在右下角托盘，看到 🐱 图标即表示运行成功
+Purr Pause v0.1.2 的 Windows 可执行版下载已暂停。新版完成许可与签名核验后将在此发布。
+
+仍可查看 [v0.1.2 发行记录](https://github.com/DavidYuboZhang/purr-pause/releases/tag/v0.1.2) 或按[开发说明](#开发)从源码运行。
 
 ## macOS 支持
 
